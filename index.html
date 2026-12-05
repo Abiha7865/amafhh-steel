@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMAFHH STEEL | Premium Kitchenware</title>
+
+<style>
+/* GENERAL DESIGN */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1e9;
+    color: #18243b;
+    line-height: 1.6;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #080f20, #172b4d, #080f20);
+    color: #d6ad52;
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 3px solid #b58a35;
+}
+
+header h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #f0d99c;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #101b32;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 13px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+nav a {
+    color: #f1d28b;
+    text-decoration: none;
+    padding: 8px 13px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #d6ad52;
+    color: #101b32;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 390px;
+    background:
+        linear-gradient(110deg, rgba(5,13,31,0.96), rgba(15,35,65,0.86)),
+        linear-gradient(135deg, #080f20, #263b5c);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 4px solid #c4a15a;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h2 {
+    color: #e4bd69;
+    font-size: clamp(30px, 6vw, 48px);
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h3 {
+    color: #fff0ce;
+    font-size: clamp(18px, 3vw, 25px);
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #e1e5ed;
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #e7c675, #b58a35);
+    color: #101b32;
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(214,173,82,0.3);
+}
+
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 45px 20px 30px;
+    background: linear-gradient(135deg, #f9f6ed, #eee5d1);
+}
+
+.intro h2 {
+    color: #172b4d;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    color: #172b4d;
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 3px;
+    background: #c4a15a;
+    margin: 10px auto 0;
+}
+
+/* COLLECTIONS */
+.collections-section {
+    padding: 40px 20px;
+}
+
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.collection-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 125px;
+    padding: 18px 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #172b4d;
+    background: linear-gradient(145deg, #fffefa, #eee7d7);
+    border: 1px solid #c4a15a;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.collection-card:hover {
+    transform: translateY(-5px);
+    background: #172b4d;
+    color: #f0d28c;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+}
+
+.collection-card strong {
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.collection-card span {
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+/* SEARCH */
+.search-area {
+    padding: 10px 20px 30px;
+    text-align: center;
+}
+
+.search-area input {
+    width: min(100%, 600px);
+    padding: 14px 18px;
+    border: 2px solid #c4a15a;
+    border-radius: 30px;
+    outline: none;
+    background: #fffefa;
+    color: #172b4d;
+    font-size: 15px;
+}
+
+.search-area input:focus {
+    border-color: #172b4d;
+    box-shadow: 0 0 8px rgba(196,161,90,0.3);
+}
+
+/* PRODUCTS */
+.products-section {
+    padding: 30px 20px 45px;
+}
+
+.products-section h3 {
+    text-align: center;
+    color: #172b4d;
+    font-size: 22px;
+    margin: 25px 0 18px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+    max-width: 1200px;
+    margin: 0 auto 35px;
+}
+
+.product {
+    background: linear-gradient(145deg, #fffefa, #f0eadc);
+    border: 1px solid #c4a15a;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0,0,0,0.14);
+}
+
+.product img {
+    width: 100%;
+    height: 175px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 7px;
+    margin-bottom: 12px;
+    transition:transform 0.35s ease;
+    cursor: zoom-in;
+}
+.product img:hover {
+    transform:scale(1.08)
+}
+.product h4 {
+    color: #172b4d;
+    font-size: 16px;
+    min-height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product .price {
+    color: #987126;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0 12px;
+}
+
+.add-button, .main-button {
+    border: 1px solid #d6ad52;
+    background: linear-gradient(135deg, #172b4d, #080f20);
+    color: #f1d28b;
+    padding: 10px 17px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-button:hover, .main-button:hover {
+    background: linear-gradient(135deg, #d6ad52, #b58a35);
+    color: #101b32;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    color: #8a641f;
+    padding: 20px;
+    font-weight: bold;
+}
+
+/* VIEW ALL BUTTON */
+.view-all-area {
+    text-align: center;
+    margin: 10px 0 35px;
+}
+
+/* CART */
+.cart-section {
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #eae1ce, #f8f5ed);
+    border-top: 2px solid #c4a15a;
+    border-bottom: 2px solid #c4a15a;
+}
+
+.cart-box {
+    max-width: 850px;
+    margin: auto;
+    background: #fffefa;
+    border: 1px solid #c4a15a;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5dcc8;
+}
+
+.cart-item p {
+    color: #172b4d;
+    font-weight: bold;
+}
+
+.remove-button {
+    background: #8b2525;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.remove-button:hover {
+    background: #5e1515;
+}
+
+.cart-total {
+    text-align: right;
+    font-size: 21px;
+    font-weight: bold;
+    color: #172b4d;
+    margin-top: 20px;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #777;
+    padding: 15px;
+}
+
+/* CHECKOUT */
+.checkout-section {
+    padding: 40px 20px;
+}
+
+.checkout-box {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background: #fffefa;
+    border: 1px solid #c4a15a;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.checkout-box label {
+    display: block;
+    color: #172b4d;
+    font-weight: bold;
+    margin: 13px 0 5px;
+}
+
+.checkout-box input,
+.checkout-box textarea,
+.checkout-box select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c4a15a;
+    border-radius: 6px;
+    outline: none;
+    background: #fff;
+    color: #172b4d;
+}
+
+.checkout-box input:focus,
+.checkout-box textarea:focus,
+.checkout-box select:focus {
+    border: 2px solid #172b4d;
+}
+
+.checkout-box textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.checkout-box .main-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+}
+
+/* ABOUT */
+.about-section {
+    padding: 45px 20px;
+    background: #172b4d;
+    color: #f5f0e4;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #e4bd69;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* FOOTER */
+footer {
+    background: #080f20;
+    color: #e4bd69;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 13px;
+}
+
+footer p + p {
+    margin-top: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .collections-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    nav {
+        gap: 4px;
+        padding: 9px 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 7px 9px;
+    }
+
+    .hero {
+        min-height: 330px;
+        padding: 45px 16px;
+    }
+
+    .collections-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .collection-card {
+        min-height: 115px;
+        padding: 13px 8px;
+    }
+
+    .collection-card strong {
+        font-size: 13px;
+    }
+
+    .collection-card span {
+        font-size: 11px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product {
+        padding: 9px;
+    }
+
+    .product img {
+        height: 125px;
+    }
+
+    .product h4 {
+        font-size: 13px;
+        min-height: 45px;
+    }
+
+    .product .price {
+        font-size: 16px;
+    }
+
+    .add-button {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .cart-box, .checkout-box {
+        padding: 16px;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 350px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="home">
+    <h1>AMAFHH STEEL</h1>
+    <p>QUALITY • ELEGANCE • TRUST</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home">HOME</a>
+    <a href="#collections">CATEGORIES</a>
+    <a href="#products">SHOP</a>
+    <a href="#about">ABOUT US</a>
+    <a href="#contact">CONTACT US</a>
+     <a href="#faq">FAQ</a>
+    <a href="#cart-section">CART 🛒</a>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="hero">
+    <div class="hero-content">
+        <h2>WELCOME TO AMAFHH STEEL</h2>
+        <h3>Elevate Your Kitchen, Elevate Your Living.</h3>
+        <p>
+            Discover premium-quality kitchenware and elegant steel essentials
+            designed to bring beauty, durability and convenience to your home.
+        </p>
+        <a href="#collections" class="hero-button">EXPLORE COLLECTION</a>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="intro">
+    <h2>Welcome to AMAFHH STEEL</h2>
+    <p>
+        Your one-stop shop for kitchen essentials! Discover quality
+        stainless steel products for your home.
+    </p>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections-section" id="collections">
+    <h2 class="section-heading">OUR COLLECTIONS</h2>
+
+    <div class="collections-grid">
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('cookers,cookware'); return false;">
+            <strong>COOKWARE</strong>
+            <span>Cookers, pans &amp; saucepans</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('gas'); return false;">
+            <strong>GAS &amp; INDUCTION</strong>
+            <span>Gas stoves, induction &amp; lighters</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Water Heaters'); return false;">
+            <strong>WATER HEATERS</strong>
+            <span>Electric water heaters</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Iron Boxes'); return false;">
+            <strong>IRON BOXES</strong>
+            <span>Home ironing appliances</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Mixers & Grinders'); return false;">
+            <strong>MIXERS &amp; GRINDERS</strong>
+            <span>Kitchen mixer appliances</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Hot Boxes'); return false;">
+            <strong>HOT BOXES</strong>
+            <span>Casseroles &amp; food storage</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('plates'); return false;">
+            <strong>PLATES &amp; BOWLS</strong>
+            <span>Steel plates, bowls &amp; dishes</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('glasses'); return false;">
+            <strong>MUGS &amp; GLASSES</strong>
+            <span>Cups, mugs &amp; tumblers</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('jugs'); return false;">
+            <strong>JUGS &amp; FLASKS</strong>
+            <span>Steel jugs, bottles &amp; flasks</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('racks'); return false;">
+            <strong>RACKS &amp; STANDS</strong>
+            <span>Steel racks &amp; utensil stands</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('utensils'); return false;">
+            <strong>LARGE STEEL UTENSILS</strong>
+            <span>Big vessels &amp; cooking pots</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Aluminium Utensils'); return false;">
+            <strong>ALUMINIUM UTENSILS</strong>
+            <span>Aluminium pots &amp; vessels</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('spoons'); return false;">
+            <strong>SPOONS &amp; CUTLERY</strong>
+            <span>Spoons, ladles &amp; cutlery</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('plates'); return false;">
+            <strong>DINNER SETS</strong>
+            <span>Complete dining collections</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Steel Cans'); return false;">
+            <strong>STEEL CANS</strong>
+            <span>Storage cans &amp; containers</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Copper Collection'); return false;">
+            <strong>COPPER COLLECTION</strong>
+            <span>Copper vessels &amp; water cans</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showComingSoon('Pooja Thalis'); return false;">
+            <strong>POOJA THALIS</strong>
+            <span>Traditional pooja essentials</span>
+        </a>
+
+        <a href="#products" class="collection-card"
+           onclick="showCollection('gas,racks,utensils,spoons'); return false;">
+            <strong>KITCHEN ACCESSORIES</strong>
+            <span>Everyday kitchen essentials</span>
+        </a>
+
+    </div>
+</section>
+
+<!-- SEARCH -->
+<section class="search-area">
+    <input
+        type="search"
+        id="searchInput"
+        placeholder="Search cookers, plates, bowls, bottles..."
+        oninput="searchProducts()"
+        aria-label="Search products">
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+    <h2 class="section-heading">OUR PRODUCTS</h2>
+
+    <div class="view-all-area">
+        <button class="main-button" onclick="showAllProducts()">
+            VIEW ALL PRODUCTS
+        </button>
+    </div>
+
+    <p class="no-results" id="noResults">No matching products found.</p>
+
+    <!-- COOKERS -->
+    <div class="product-category" data-collection="cookers">
+        <h3>PRESSURE &amp; RICE COOKERS</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="cooker.jpg.jpeg" alt="Prestige Pressure Cooker">
+                <h4>Prestige Pressure Cooker</h4>
+                <p class="price">₹1,499</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="rice cooker.png" alt="Rice Cooker">
+                <h4>Rice Cooker</h4>
+                <p class="price">₹1,299</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- COOKWARE -->
+    <div class="product-category" data-collection="cookware">
+        <h3>COOKWARE COLLECTION</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="sauce pan.jpg.jpeg" alt="Stainless Steel Sauce Pan">
+                <h4>Stainless Steel Sauce Pan</h4>
+                <p class="price">₹599</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="pan.png" alt="Stainless Frying Pan">
+                <h4>Stainless Frying Pan</h4>
+                <p class="price">₹499</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- GAS -->
+    <div class="product-category" data-collection="gas">
+        <h3>GAS &amp; KITCHEN ACCESSORIES</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="gas.jpeg" alt="Stainless Steel Gas Stove">
+                <h4>Stainless Steel Gas Stove</h4>
+                <p class="price">₹2,499</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="Gas lighter.png" alt="Stainless Steel Gas Lighter">
+                <h4>Stainless Steel Gas Lighter</h4>
+                <p class="price">₹129</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RACKS -->
+    <div class="product-category" data-collection="racks">
+        <h3>RACKS &amp; STANDS</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="stand.jpeg" alt="Stainless Steel Utensil Stand">
+                <h4>Stainless Steel Utensil Stand</h4>
+                <p class="price">₹499</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- UTENSILS -->
+    <div class="product-category" data-collection="utensils">
+        <h3>STEEL UTENSILS</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="kitchen utensils.png" alt="Stainless Steel Kitchen Utensils">
+                <h4>Stainless Steel Kitchen Utensils</h4>
+                <p class="price">₹349</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PLATES AND BOWLS -->
+    <div class="product-category" data-collection="plates">
+        <h3>PLATES, BOWLS &amp; DINNER SETS</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="utensils.jpg.jpeg" alt="Stainless Steel Plates">
+                <h4>Stainless Steel Plates</h4>
+                <p class="price">₹250</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="bowls.jpeg" alt="Stainless Steel Bowls">
+                <h4>Stainless Steel Bowls</h4>
+                <p class="price">₹250</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="dinner set.jpeg" alt="Dinner Set">
+                <h4>Dinner Set</h4>
+                <p class="price">₹749</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="steel dinner set.jpeg" alt="Steel Dinner Set">
+                <h4>Steel Dinner Set</h4>
+                <p class="price">₹949</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- GLASSES AND CUPS -->
+    <div class="product-category" data-collection="glasses">
+        <h3>GLASSES &amp; TEA CUPS</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="glasses.png" alt="Stainless Steel Glasses">
+                <h4>Stainless Steel Glasses</h4>
+                <p class="price">₹149</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="tea cups.png" alt="Stainless Steel Tea Cups">
+                <h4>Stainless Steel Tea Cups</h4>
+                <p class="price">₹129</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SPOONS AND CUTLERY -->
+    <div class="product-category" data-collection="spoons">
+        <h3>SPOONS &amp; CUTLERY</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="spoons.jpeg" alt="Stainless Steel Spoons">
+                <h4>Stainless Steel Spoons</h4>
+                <p class="price">₹99</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="cutlery set.png" alt="Stainless Cutlery Set">
+                <h4>Stainless Cutlery Set</h4>
+                <p class="price">₹149</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JUGS AND BOTTLES -->
+    <div class="product-category" data-collection="jugs">
+        <h3>JUGS, BOTTLES &amp; FLASKS</h3>
+        <div class="product-grid">
+
+            <div class="product">
+                <img src="jugs.jpeg" alt="Stainless Steel Jugs">
+                <h4>Stainless Steel Jugs</h4>
+                <p class="price">₹299</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="bottle.png" alt="Stainless Steel Bottles">
+                <h4>Stainless Steel Bottles</h4>
+                <p class="price">₹199</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+            <div class="product">
+                <img src="flasks.png" alt="Stainless Steel Flask">
+                <h4>Stainless Steel Flask</h4>
+                <p class="price">₹249</p>
+                <button class="add-button" onclick="addToCart(this)">ADD TO CART</button>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- SHOPPING CART -->
+<section class="cart-section" id="cart-section">
+    <h2 class="section-heading">MY SHOPPING CART 🛒</h2>
+
+    <div class="cart-box">
+        <div id="cart">
+            <p class="empty-cart">Your cart is currently empty.</p>
+        </div>
+
+        <p class="cart-total" id="cartTotal">Total: ₹0</p>
+    </div>
+</section>
+
+<!-- CHECKOUT -->
+<section class="checkout-section" id="checkout">
+    <h2 class="section-heading">CHECKOUT</h2>
+
+    <div class="checkout-box">
+        <form id="checkoutForm" onsubmit="placeOrder(event)">
+
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName"
+                   placeholder="Enter your full name" required>
+
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone"
+                   placeholder="Enter your phone number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <label for="customerAddress">Delivery Address</label>
+            <textarea id="customerAddress"
+                      placeholder="Enter your complete delivery address"
+                      required></textarea>
+
+            <label for="paymentMethod">Payment Method</label>
+            <select id="paymentMethod" required>
+                <option value="">Select payment method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="UPI">UPI</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button type="submit" class="main-button">
+                PLACE ORDER
+            </button>
+
+        </form>
+    </div>
+</section>
+
+<!-- ABOUT US -->
+<section class="about-section" id="about">
+    <h2>ABOUT AMAFHH STEEL</h2>
+    <p>
+        At AMAFHH STEEL, we believe every home deserves quality kitchen
+        essentials. Explore our collection of practical, elegant and
+        durable products designed for everyday living.
+    </p>
+</section>
+<!-- CONTACT US -->
+<section id="contact">
+    <h2>CONTACT AMAFHH STEEL</h2>
+    <p>Have questions? Get in touch with us!</p>
+    <p>WhatsApp: +91 8618539239</p>
+    <a href="https://wa.me/918618539232" target="_blank">
+        Chat With Us on WhatsApp
+    </a>
+</section>
+<!-- FOOTER -->
+<!-- FAQ SECTION -->
+<section id="faq">
+    <h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+    <details>
+        <summary>How can I place an order?</summary>
+        <p>Choose your products, add them to your cart and place your order through WhatsApp.</p>
+    </details>
+
+    <details>
+        <summary>Do you deliver across India?</summary>
+        <p>Yes! We aim to provide delivery across India, subject to service availability.</p>
+    </details>
+
+    <details>
+        <summary>How can I track my order?</summary>
+        <p>Once your order is dispatched, we will share the tracking details with you.</p>
+    </details>
+
+    <details>
+        <summary>How can I contact AMAFHH STEEL?</summary>
+        <p>Contact us on WhatsApp at +91 8618539239.</p>
+    </details>
+</section>
+<footer>
+    <p>© 2026 AMAFHH STEEL. All Rights Reserved.</p>
+    <p>QUALITY • ELEGANCE • TRUST</p>
+</footer>
+
+<script>
+/* SHOPPING CART */
+let cartItems = (
+    JSON.parse(localStorage.getItem("amafhhCart")) || []
+).map(item => ({
+    ...item,
+    quantity: item.quantity || 1
+}));
+
+function addToCart(button) {
+    const product = button.closest(".product");
+    const productName = product.querySelector("h4").textContent;
+    const priceText = product.querySelector(".price").textContent;
+    const productPrice = Number(priceText.replace(/[₹,]/g, ""));
+
+    const existingItem = cartItems.find(
+        item => item.name === productName
+    );
+
+    if (existingItem) {
+        existingItem.quantity += 1;
+    } else {
+        cartItems.push({
+            name: productName,
+            price: productPrice,
+            quantity: 1
+        });
+    }
+
+    displayCart();
+    alert(productName + " added to your cart!");
+}
+
+function displayCart() {
+    const cart = document.getElementById("cart");
+    const totalElement = document.getElementById("cartTotal");
+
+    localStorage.setItem(
+        "amafhhCart",
+        JSON.stringify(cartItems)
+    );
+
+    cart.innerHTML = "";
+
+    if (cartItems.length === 0) {
+        cart.innerHTML = '<p class="empty-cart">Your cart is currently empty.</p>';
+        totalElement.textContent = "Total: ₹0";
+        return;
+    }
+
+    let total = 0;
+
+    cartItems.forEach(function(item, index) {
+        item.quantity = item.quantity || 1;
+
+        total += item.price * item.quantity;
+
+        const itemRow = document.createElement("div");
+        itemRow.className = "cart-item";
+
+        const itemText = document.createElement("p");
+        itemText.textContent =
+            item.name + " × " + item.quantity +
+            " — ₹" + (item.price * item.quantity).toLocaleString("en-IN");
+
+        const quantityControls = document.createElement("div");
+        quantityControls.className = "quantity-controls";
+
+        const minusButton = document.createElement("button");
+        minusButton.textContent = "−";
+        minusButton.type = "button";
+
+        minusButton.onclick = function() {
+            if (item.quantity > 1) {
+                item.quantity -= 1;
+            } else {
+                cartItems.splice(index, 1);
+            }
+            displayCart();
+        };
+
+        const quantityText = document.createElement("span");
+        quantityText.textContent = item.quantity;
+
+        const plusButton = document.createElement("button");
+        plusButton.textContent = "+";
+        plusButton.type = "button";
+
+        plusButton.onclick = function() {
+            item.quantity += 1;
+            displayCart();
+        };
+
+        quantityControls.appendChild(minusButton);
+        quantityControls.appendChild(quantityText);
+        quantityControls.appendChild(plusButton);
+
+        const removeButton = document.createElement("button");
+        removeButton.className = "remove-button";
+        removeButton.textContent = "REMOVE";
+        removeButton.type = "button";
+
+        removeButton.onclick = function() {
+            removeFromCart(index);
+        };
+
+        itemRow.appendChild(itemText);
+        itemRow.appendChild(quantityControls);
+        itemRow.appendChild(removeButton);
+
+        cart.appendChild(itemRow);
+    });
+
+    totalElement.textContent =
+        "Total: ₹" + total.toLocaleString("en-IN");
+}
+
+function removeFromCart(index) {
+    cartItems.splice(index, 1);
+    displayCart();
+}
+
+/* COLLECTION FILTER */
+function showCollection(collectionNames) {
+    const selectedCollections = collectionNames.split(",");
+    const categories = document.querySelectorAll(".product-category");
+
+    document.getElementById("searchInput").value = "";
+
+    categories.forEach(function(category) {
+        const categoryName = category.dataset.collection;
+        category.style.display =
+            selectedCollections.includes(categoryName) ? "block" : "none";
+    });
+
+    document.getElementById("noResults").style.display = "none";
+
+    document.getElementById("products").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+/* COMING SOON COLLECTIONS */
+function showComingSoon(collectionName) {
+    alert(collectionName + " collection is coming soon! Stay tuned.");
+}
+
+/* SHOW ALL PRODUCTS */
+function showAllProducts() {
+    document.getElementById("searchInput").value = "";
+
+    document.querySelectorAll(".product-category").forEach(function(category) {
+        category.style.display = "block";
+    });
+
+    document.querySelectorAll(".product").forEach(function(product) {
+        product.style.display = "block";
+    });
+
+    document.getElementById("noResults").style.display = "none";
+
+    document.getElementById("products").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+/* SEARCH PRODUCTS */
+function searchProducts() {
+    const searchTerm = document.getElementById("searchInput")
+        .value.toLowerCase().trim();
+
+    const categories = document.querySelectorAll(".product-category");
+    let totalMatches = 0;
+
+    categories.forEach(function(category) {
+        let categoryMatches = 0;
+
+        const products = category.querySelectorAll(".product");
+
+        products.forEach(function(product) {
+            const productText = product.textContent.toLowerCase();
+
+            if (productText.includes(searchTerm)) {
+                product.style.display = "block";
+                categoryMatches++;
+                totalMatches++;
+            } else {
+                product.style.display = "none";
+            }
+        });
+
+        category.style.display = categoryMatches > 0 ? "block" : "none";
+    });
+
+    document.getElementById("noResults").style.display =
+        totalMatches === 0 ? "block" : "none";
+}
+
+/* CHECKOUT */
+function placeOrder(event) {
+    event.preventDefault();
+
+    if (cartItems.length === 0) {
+        alert("Your cart is empty. Please add products before checkout.");
+        return;
+    }
+
+    const name = document.getElementById("customerName").value.trim();
+    const phone = document.getElementById("customerPhone").value.trim();
+    const address = document.getElementById("customerAddress").value.trim();
+    const payment = document.getElementById("paymentMethod").value;
+
+    if (!name || !phone || !address || !payment) {
+        alert("Please fill in all checkout details.");
+        return;
+    }
+
+    const total = cartItems.reduce(function(sum, item) {
+        return sum + item.price;
+    }, 0);
+
+    let orderMessage = "Hello AMAFHH STEEL! I would like to place an order.%0A";
+
+    orderMessage += "%0AName: " + encodeURIComponent(name);
+    orderMessage += "%0APhone: " + encodeURIComponent(phone);
+    orderMessage += "%0AAddress: " + encodeURIComponent(address);
+    orderMessage += "%0APayment: " + encodeURIComponent(payment);
+    orderMessage += "%0A%0AOrder Details:%0A";
+
+    cartItems.forEach(function(item, index) {
+        orderMessage += encodeURIComponent(
+            (index + 1) + ". " + item.name + " - ₹" +
+            item.price.toLocaleString("en-IN")
+        ) + "%0A";
+    });
+
+    orderMessage += "%0ATotal: ₹" + total.toLocaleString("en-IN");
+
+    /*
+       IMPORTANT:
+       Replace the placeholder below with the shop's official
+       WhatsApp number, including country code and without + or spaces.
+    */
+    const shopNumber = "918618539232";
+
+    if (shopNumber.includes("X")) {
+        alert(
+            "Your order details are ready! Before WhatsApp checkout can work, " +
+            "the shop's official WhatsApp number must be added to the website."
+        );
+        return;
+    }
+
+    const whatsappURL =
+        "https://wa.me/" + shopNumber + "?text=" + orderMessage;
+
+    window.open(whatsappURL, "_blank");
+}
+// DISPLAY SAVED CART WHEN PAGE LOADS
+displayCart();
+</script>
+
+</body>
+</html>
